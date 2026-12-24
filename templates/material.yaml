@@ -1,0 +1,7 @@
+key: material
+name: Material
+type: choice
+choices:
+  - 6061-T6 Aluminum
+  - 5052-H32 Aluminum
+  - Polycarbonate

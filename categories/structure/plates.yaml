@@ -2,3 +2,10 @@ key: plates
 name: Plates
 description: 板材
 parent: structure
+parameters:
+  - template: material
+    required: true
+  - template: thickness
+    required: true
+  - template: sheet-width
+  - template: sheet-length
