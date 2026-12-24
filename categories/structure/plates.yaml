@@ -1,6 +1,6 @@
 key: plates
-name: Plates
-description: 板材
+name: "Plates & Sheets"
+description: 板材（原料）
 parent: structure
 parameters:
   - template: material
