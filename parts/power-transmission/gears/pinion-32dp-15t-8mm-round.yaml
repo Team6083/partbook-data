@@ -1,0 +1,14 @@
+key: pinion-32dp-15t-8mm-round
+name: 15T 32 DP Pinion Gear – 8 mm Round Bore
+description: 32 DP 15 齒 pinion，8 mm 圓孔，壓入 CIM 等 8 mm 軸馬達；用於 EVO 減速箱。
+category: gears
+manufacturerParts:
+  - key: pinion-32dp-15t-8mm-round-am-3482
+    company: andymark
+    mpn: am-3482
+supplierParts:
+  - key: pinion-32dp-15t-8mm-round-andymark
+    company: andymark
+    manufacturerPart: pinion-32dp-15t-8mm-round-am-3482
+    sku: am-3482
+    url: https://www.andymark.com/products/32-dp-pinion-gears

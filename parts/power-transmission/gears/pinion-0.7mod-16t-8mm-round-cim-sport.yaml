@@ -1,0 +1,14 @@
+key: pinion-0.7mod-16t-8mm-round-cim-sport
+name: 16T 0.7 Module Pinion Gear – 8 mm Round Bore (CIM Sport)
+description: 0.7 模數 16 齒鋼製 pinion，8 mm 圓孔，以干涉配合壓入 CIM／NEO 馬達軸（需 arbor press）；用於 Sport Gearbox。
+category: gears
+manufacturerParts:
+  - key: pinion-0.7mod-16t-8mm-round-cim-sport-am-3785
+    company: andymark
+    mpn: am-3785
+supplierParts:
+  - key: pinion-0.7mod-16t-8mm-round-cim-sport-andymark
+    company: andymark
+    manufacturerPart: pinion-0.7mod-16t-8mm-round-cim-sport-am-3785
+    sku: am-3785
+    url: https://www.andymark.com/products/sport-gearbox-pinion
