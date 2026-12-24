@@ -8,4 +8,6 @@ parameters:
   - template: thickness
     required: true
   - template: sheet-width
+    required: false
   - template: sheet-length
+    required: false
