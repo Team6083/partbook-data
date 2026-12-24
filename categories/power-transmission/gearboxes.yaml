@@ -1,0 +1,4 @@
+key: gearboxes
+name: Gearboxes
+description: 齒輪箱
+parent: power-transmission

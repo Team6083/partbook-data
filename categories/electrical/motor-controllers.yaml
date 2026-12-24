@@ -1,0 +1,4 @@
+key: motor-controllers
+name: Motor Controllers
+description: 馬達控制器
+parent: electrical

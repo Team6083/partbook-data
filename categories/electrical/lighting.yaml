@@ -1,0 +1,4 @@
+key: lighting
+name: Lighting
+description: 燈光
+parent: electrical

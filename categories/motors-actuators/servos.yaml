@@ -1,0 +1,4 @@
+key: servos
+name: Servos
+description: 伺服馬達
+parent: motors-actuators

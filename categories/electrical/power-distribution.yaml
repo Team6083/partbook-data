@@ -1,0 +1,4 @@
+key: power-distribution
+name: Power Distribution
+description: 電源分配
+parent: electrical

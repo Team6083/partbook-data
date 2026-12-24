@@ -1,0 +1,4 @@
+key: compressors-tanks
+name: "Compressors & Tanks"
+description: "壓縮機 & 儲氣"
+parent: pneumatics

@@ -1,0 +1,4 @@
+key: breakers-fuses
+name: "Breakers & Fuses"
+description: "斷路器 & 保險絲"
+parent: electrical

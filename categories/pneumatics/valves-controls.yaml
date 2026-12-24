@@ -1,0 +1,4 @@
+key: valves-controls
+name: "Valves & Controls"
+description: "閥 & 控制元件"
+parent: pneumatics
