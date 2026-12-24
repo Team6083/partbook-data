@@ -1,0 +1,13 @@
+key: andymark
+adopt:
+  id: "6b2ce567fe5c8a683f9cf2ce"
+  version: 1
+name: AndyMark
+website: https://andymark.com
+isManufacturer: true
+isSupplier: true
+aliases:
+  - Andy Mark
+  - www.andymark.com
+  - andymark.com
+defaultCurrency: USD
