@@ -14,7 +14,7 @@ runs:
       env:
         # THE VERSION OF THE TOOL, for all workflows: a release tag (v1.2.3) or
         # a full commit hash of github.com/team6083/partbook.
-        PARTBOOK_SYNC_VERSION: b011ce184c24a6f9a9f6b66d80c073f1f79a4bcf
+        PARTBOOK_SYNC_VERSION: 90438a971807a97c344c6dd5c4940c8e32355533
         # setup-go sets "local"; let Go fetch a newer toolchain if needed.
         GOTOOLCHAIN: auto
       run: |
