@@ -1,0 +1,4 @@
+key: motors
+name: Motors
+description: 馬達
+parent: motors-actuators

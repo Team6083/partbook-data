@@ -1,0 +1,4 @@
+key: batteries
+name: Batteries
+description: 電池
+parent: electrical

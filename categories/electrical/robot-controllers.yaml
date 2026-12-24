@@ -1,0 +1,4 @@
+key: robot-controllers
+name: Robot Controllers
+description: 主控制器
+parent: electrical

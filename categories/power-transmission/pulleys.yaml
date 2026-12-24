@@ -1,0 +1,4 @@
+key: pulleys
+name: Pulleys
+description: "皮帶輪 / 滑輪"
+parent: power-transmission

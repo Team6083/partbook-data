@@ -1,0 +1,4 @@
+key: pneumatic-cylinders
+name: Pneumatic Cylinders
+description: 氣壓缸
+parent: pneumatics

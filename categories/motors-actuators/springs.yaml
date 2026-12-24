@@ -1,0 +1,4 @@
+key: springs
+name: Springs
+description: 彈簧
+parent: motors-actuators

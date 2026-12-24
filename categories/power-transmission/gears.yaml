@@ -1,0 +1,4 @@
+key: gears
+name: Gears
+description: 齒輪
+parent: power-transmission

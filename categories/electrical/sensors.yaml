@@ -1,0 +1,4 @@
+key: sensors
+name: Sensors
+description: 感測器
+parent: electrical

@@ -1,0 +1,4 @@
+key: network-switches
+name: Network Switches
+description: 交換器
+parent: tools-equipment

@@ -1,0 +1,4 @@
+key: power-tools
+name: Power Tools
+description: 電動工具
+parent: tools-equipment
