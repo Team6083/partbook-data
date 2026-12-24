@@ -1,0 +1,14 @@
+key: cim-motor-2.5-in-15t-evo
+name: CIM Motor 2.5 in. – 15T 32 DP Pinion (EVO)
+description: CIM Motor 已裝 15 齒 32 DP pinion，用於 EVO 減速箱。
+category: motors
+manufacturerParts:
+  - key: cim-motor-2.5-in-15t-evo-am-0255-15t
+    company: andymark
+    mpn: am-0255_15T
+supplierParts:
+  - key: cim-motor-2.5-in-15t-evo-andymark
+    company: andymark
+    manufacturerPart: cim-motor-2.5-in-15t-evo-am-0255-15t
+    sku: am-0255_15T
+    url: https://andymark.com/products/2-5-in-cim-motor?variant=44497393713324

@@ -15,15 +15,3 @@ supplierParts:
     manufacturerPart: cim-motor-2.5-in-pm25r-45f-1003
     sku: am-0255
     url: https://andymark.com/products/2-5-in-cim-motor?variant=44497393680556
-  - key: cim-motor-2.5-in-am-0255-15t
-    company: andymark
-    manufacturerPart: cim-motor-2.5-in-pm25r-45f-1003
-    sku: am-0255_15T
-    url: https://andymark.com/products/2-5-in-cim-motor?variant=44497393713324
-    description: 已裝 15 齒 32 DP pinion（for EVO）
-  - key: cim-motor-2.5-in-am-0255-16t
-    company: andymark
-    manufacturerPart: cim-motor-2.5-in-pm25r-45f-1003
-    sku: am-0255_16T
-    url: https://andymark.com/products/2-5-in-cim-motor?variant=44497393746092
-    description: 已裝 16 齒 pinion（for Sport Gearbox）
