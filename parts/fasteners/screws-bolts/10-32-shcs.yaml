@@ -2,6 +2,10 @@ key: 10-32-shcs
 name: "#10-32 SHCS"
 category: screws-bolts
 isTemplate: true
+variantParameters:
+  - screw-bolt-length
+  - material
+  - finish
 parameters:
   - template: screw-bolt-head
     value: SHCS
