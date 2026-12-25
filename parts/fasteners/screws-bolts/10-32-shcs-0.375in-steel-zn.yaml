@@ -1,0 +1,17 @@
+key: 10-32-shcs-0.375in-steel-zn
+name: "#10-32 SHCS - 3/8\" (Steel, Zinc)"
+category: screws-bolts
+variantOf: 10-32-shcs
+parameters:
+  - template: screw-bolt-length
+    value: 0.375
+    unit: in
+  - template: material
+    value: Alloy Steel
+  - template: finish
+    value: Zinc
+supplierParts:
+  - key: 10-32-shcs-0.375in-steel-zn-am-1359
+    company: andymark
+    sku: am-1359
+    url: https://www.andymark.com/products/10-32-x-0-375-in-socket-head-cap-screw-1
