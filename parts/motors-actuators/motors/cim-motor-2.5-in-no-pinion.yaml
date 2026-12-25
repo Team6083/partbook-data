@@ -1,0 +1,16 @@
+key: cim-motor-2.5-in-no-pinion
+name: CIM Motor 2.5 in. – No Pinion
+description: CIM Motor 裸馬達，未裝 pinion。
+category: motors
+variantOf: cim-motor-2.5-in
+trackingMode: serialized
+manufacturerParts:
+  - key: cim-motor-2.5-in-no-pinion-pm25r-45f-1003
+    company: ccl-motor
+    mpn: PM25R-45F-1003
+supplierParts:
+  - key: cim-motor-2.5-in-no-pinion-andymark
+    company: andymark
+    manufacturerPart: cim-motor-2.5-in-no-pinion-pm25r-45f-1003
+    sku: am-0255
+    url: https://andymark.com/products/2-5-in-cim-motor?variant=44497393680556
