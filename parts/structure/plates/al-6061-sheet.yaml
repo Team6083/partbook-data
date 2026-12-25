@@ -2,6 +2,10 @@ key: al-6061-sheet
 name: 6061-T6 Aluminum Sheet
 category: plates
 isTemplate: true
+variantParameters:
+  - thickness
+  - sheet-width
+  - sheet-length
 parameters:
   - template: material
     value: AL-6061-T6
