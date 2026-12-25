@@ -1,0 +1,8 @@
+key: screw-bolt-head
+name: Head Specifications
+type: choice
+choices:
+  - SHCS
+  - BHCS
+  - FHCS
+  - External Hex

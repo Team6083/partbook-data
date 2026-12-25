@@ -1,0 +1,9 @@
+key: m3-shcs-screw
+name: M3 SHCS Screw
+category: screws-bolts
+isTemplate: true
+parameters:
+  - template: screw-bolt-head
+    value: SHCS
+  - template: screw-bolt-thread
+    value: ISO M3
