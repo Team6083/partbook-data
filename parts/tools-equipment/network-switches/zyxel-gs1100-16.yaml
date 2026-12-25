@@ -1,0 +1,8 @@
+key: zyxel-gs1100-16
+name: Zyxel GS1100-16 16-Port GbE Unmanaged Switch
+category: network-switches
+trackingMode: serialized
+manufacturerParts:
+  - key: zyxel-gs1100-16-zyxel
+    company: zyxel
+    mpn: GS1100-16
