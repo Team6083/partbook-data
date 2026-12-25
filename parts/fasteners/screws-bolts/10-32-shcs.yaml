@@ -1,0 +1,9 @@
+key: 10-32-shcs
+name: "#10-32 SHCS"
+category: screws-bolts
+isTemplate: true
+parameters:
+  - template: screw-bolt-head
+    value: SHCS
+  - template: screw-bolt-thread
+    value: "UNF #10-32"
