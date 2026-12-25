@@ -43,6 +43,37 @@ To check the files before pushing, with the version that is pinned in
 go run github.com/team6083/partbook/cmd/partbook-sync@<version> check
 ```
 
+## Conventions
+
+`check` does not enforce these; keep them so records stay consistent.
+
+**Template part and variants.** A family of parts is one template part
+(`isTemplate: true`) carrying the parameters all members share, and one variant
+per orderable size (`variantOf: <template key>`) carrying only what differs.
+For screws, the template holds head and thread; the variant holds length,
+material and finish:
+
+```
+m3-shcs                     M3 SHCS
+m3-shcs-30-steel-bo         M3 SHCS - 30mm (Steel, Black Oxide)
+10-32-shcs                  #10-32 SHCS
+10-32-shcs-0.5in-steel-bo   #10-32 SHCS - 1/2" (Steel, Black Oxide)
+```
+
+A stainless part has no `finish`.
+
+**Inch values.** Write each inch size in one form per field:
+
+| Field | Form | Example |
+| ----- | ---- | ------- |
+| parameter `value` | decimal, with `unit: in` | `0.5`, `0.375`, `1.25` |
+| `name` | fraction, with `"` | `1/2"`, `3/8"`, `1-1/4"` |
+| `key` | decimal, with `in` | `0.5in`, `0.375in`, `1.25in` |
+
+Leave inch values in inches: the parameter's `unit` converts them. In YAML,
+quote a `name` that contains `"` or starts with `#`:
+`name: "#10-32 SHCS - 1/2\" (Steel, Black Oxide)"`.
+
 ## The preview comment
 
 The comment on a pull request shows what merging it would change on the server
