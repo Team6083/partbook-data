@@ -2,6 +2,7 @@ key: cim-motor-2.5-in-16t-sport
 name: CIM Motor 2.5 in. – 16T Pinion (Sport Gearbox)
 description: CIM Motor 已裝 16 齒 pinion，用於 Sport Gearbox。
 category: motors
+variantOf: cim-motor
 trackingMode: serialized
 isAssembly: true
 manufacturerParts:

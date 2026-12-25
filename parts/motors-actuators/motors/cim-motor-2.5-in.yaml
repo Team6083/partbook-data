@@ -2,9 +2,10 @@ key: cim-motor-2.5-in
 adopt:
   id: "6b2ceefbe3c78b4e3fca285d"
   version: 1
-name: CIM Motor 2.5 in.
+name: CIM Motor 2.5 in. – No Pinion
 description: This brushed DC motor is 2.5 inches in diameter and delivers 337 watts of power.
 category: motors
+variantOf: cim-motor
 trackingMode: serialized
 manufacturerParts:
   - key: cim-motor-2.5-in-pm25r-45f-1003
