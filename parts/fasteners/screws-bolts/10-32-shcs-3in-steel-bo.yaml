@@ -7,7 +7,7 @@ parameters:
     value: 3
     unit: in
   - template: material
-    value: Steel
+    value: Alloy Steel
   - template: finish
     value: Black Oxide
 supplierParts:

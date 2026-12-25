@@ -1,13 +1,8 @@
 key: chain-break-35
 name: "ARC #35 Chain Break"
 category: chain-breakers
-manufacturerParts:
-  - key: chain-break-35-andymark
-    company: andymark
-    mpn: am-4022
 supplierParts:
   - key: chain-break-35-am-4022
     company: andymark
-    manufacturerPart: chain-break-35-andymark
     sku: am-4022
     url: https://www.andymark.com/products/35-chain-break

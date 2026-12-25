@@ -1,13 +1,8 @@
 key: chain-break-25
 name: "DarkSoul #25 Chain Break"
 category: chain-breakers
-manufacturerParts:
-  - key: chain-break-25-andymark
-    company: andymark
-    mpn: am-4024
 supplierParts:
   - key: chain-break-25-am-4024
     company: andymark
-    manufacturerPart: chain-break-25-andymark
     sku: am-4024
     url: https://www.andymark.com/products/25-chain-break
