@@ -1,8 +1,0 @@
-key: microsoft-surface-laptop-go
-name: Microsoft Surface Laptop Go (1st Gen)
-category: laptops
-trackingMode: serialized
-manufacturerParts:
-  - key: microsoft-surface-laptop-go-microsoft
-    company: microsoft
-    mpn: 1943

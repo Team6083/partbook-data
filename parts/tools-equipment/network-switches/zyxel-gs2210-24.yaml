@@ -1,8 +1,0 @@
-key: zyxel-gs2210-24
-name: Zyxel GS2210-24 L2 Managed Switch
-category: network-switches
-trackingMode: serialized
-manufacturerParts:
-  - key: zyxel-gs2210-24-zyxel
-    company: zyxel
-    mpn: GS2210-24

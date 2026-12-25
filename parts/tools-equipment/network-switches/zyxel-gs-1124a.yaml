@@ -1,8 +1,0 @@
-key: zyxel-gs-1124a
-name: Zyxel GS-1124A 24-Port GbE Unmanaged Switch
-category: network-switches
-trackingMode: serialized
-manufacturerParts:
-  - key: zyxel-gs-1124a-zyxel
-    company: zyxel
-    mpn: GS-1124A
