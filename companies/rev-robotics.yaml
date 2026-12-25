@@ -1,0 +1,7 @@
+key: rev-robotics
+name: REV Robotics
+website: https://www.revrobotics.com
+isSupplier: true
+aliases:
+  - REV
+defaultCurrency: USD

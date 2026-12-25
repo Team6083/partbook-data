@@ -7,6 +7,6 @@ parameters:
     value: 30
     unit: mm
   - template: material
-    value: Carbon Steel
+    value: Steel
   - template: finish
     value: Black Oxide

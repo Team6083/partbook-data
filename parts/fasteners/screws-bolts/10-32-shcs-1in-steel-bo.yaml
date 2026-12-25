@@ -1,0 +1,18 @@
+key: 10-32-shcs-1in-steel-bo
+name: "#10-32 SHCS - 1\" (Steel, Black Oxide)"
+category: screws-bolts
+variantOf: 10-32-shcs
+parameters:
+  - template: screw-bolt-length
+    value: 1
+    unit: in
+  - template: material
+    value: Steel
+  - template: finish
+    value: Black Oxide
+supplierParts:
+  - key: 10-32-shcs-1in-steel-bo-rev-29-2922
+    company: rev-robotics
+    sku: REV-29-2922-PK50
+    url: https://www.revrobotics.com/10-32-Socket-Head-Screws/
+    packQuantity: 50

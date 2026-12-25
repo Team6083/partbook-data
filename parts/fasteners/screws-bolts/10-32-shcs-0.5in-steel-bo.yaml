@@ -7,6 +7,12 @@ parameters:
     value: 0.5
     unit: in
   - template: material
-    value: Carbon Steel
+    value: Steel
   - template: finish
     value: Black Oxide
+supplierParts:
+  - key: 10-32-shcs-0.5in-steel-bo-rev-29-2914
+    company: rev-robotics
+    sku: REV-29-2914-PK50
+    url: https://www.revrobotics.com/10-32-Socket-Head-Screws/
+    packQuantity: 50
