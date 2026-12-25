@@ -1,0 +1,17 @@
+key: 10-32-shcs-3in-steel-zn
+name: "#10-32 SHCS - 3\" (Steel, Zinc)"
+category: screws-bolts
+variantOf: 10-32-shcs
+parameters:
+  - template: screw-bolt-length
+    value: 3
+    unit: in
+  - template: material
+    value: Alloy Steel
+  - template: finish
+    value: Zinc
+supplierParts:
+  - key: 10-32-shcs-3in-steel-zn-am-1522
+    company: andymark
+    sku: am-1522
+    url: https://www.andymark.com/products/10-32-x-3-in-socket-head-cap-screw

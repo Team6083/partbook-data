@@ -1,0 +1,17 @@
+key: 10-32-shcs-1in-steel-zn
+name: "#10-32 SHCS - 1\" (Steel, Zinc)"
+category: screws-bolts
+variantOf: 10-32-shcs
+parameters:
+  - template: screw-bolt-length
+    value: 1
+    unit: in
+  - template: material
+    value: Alloy Steel
+  - template: finish
+    value: Zinc
+supplierParts:
+  - key: 10-32-shcs-1in-steel-zn-am-1056
+    company: andymark
+    sku: am-1056
+    url: https://www.andymark.com/products/10-32-x-1-in-socket-head-cap-screw-1
