@@ -1,0 +1,12 @@
+key: 10-32-shcs-0.5in-steel-bo
+name: "#10-32 SHCS - 1/2\" (Steel, Black Oxide)"
+category: screws-bolts
+variantOf: 10-32-shcs
+parameters:
+  - template: screw-bolt-length
+    value: 0.5
+    unit: in
+  - template: material
+    value: Carbon Steel
+  - template: finish
+    value: Black Oxide
