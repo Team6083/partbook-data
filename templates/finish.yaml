@@ -1,0 +1,6 @@
+key: finish
+name: Finish
+type: choice
+choices:
+  - Zinc
+  - Black Oxide

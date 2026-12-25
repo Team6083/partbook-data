@@ -4,4 +4,4 @@ category: plates
 isTemplate: true
 parameters:
   - template: material
-    value: 6061-T6 Aluminum
+    value: AL-6061-T6

@@ -2,3 +2,14 @@ key: screws-bolts
 name: "Screws & Bolts"
 description: 螺絲
 parent: fasteners
+parameters:
+  - template: screw-bolt-head
+    required: true
+  - template: screw-bolt-thread
+    required: true
+  - template: screw-bolt-length
+    required: true
+  - template: material
+    required: false
+  - template: finish
+    required: false

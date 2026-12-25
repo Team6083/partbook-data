@@ -2,6 +2,16 @@ key: material
 name: Material
 type: choice
 choices:
-  - 6061-T6 Aluminum
-  - 5052-H32 Aluminum
-  - Polycarbonate
+  - AL-5052-H32
+  - AL-6061-T6
+  - AL-6063
+  - AL-7075
+  - Carbon Steel
+  - Stainless Steel
+  - Acrylic / PMMA
+  - PC
+  - PLA
+  - ABS
+  - TPU
+  - PETG
+  - Wood
