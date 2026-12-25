@@ -1,7 +1,7 @@
-key: m3-shcs-screw-30-steel-bo
-name: M3 SHCS Screw - 30mm (Steel, Black Oxide)
+key: m3-shcs-30-steel-bo
+name: M3 SHCS - 30mm (Steel, Black Oxide)
 category: screws-bolts
-variantOf: m3-shcs-screw
+variantOf: m3-shcs
 parameters:
   - template: screw-bolt-length
     value: 30
