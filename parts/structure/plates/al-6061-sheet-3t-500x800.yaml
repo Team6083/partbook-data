@@ -1,0 +1,21 @@
+key: al-6061-sheet-3t-500x800
+name: 6061-T6 Aluminum Sheet - 3T 500 x 800 mm
+description: 原耗材編號 MAT-AL6061-3T-500800-FP
+category: plates
+variantOf: al-6061-sheet
+parameters:
+  - template: material
+    value: AL-6061-T6
+  - template: thickness
+    value: 3
+    unit: mm
+  - template: sheet-width
+    value: 500
+    unit: mm
+  - template: sheet-length
+    value: 800
+    unit: mm
+supplierParts:
+  - key: al-6061-sheet-3t-500x800-fa-pao
+    company: fa-pao
+    sku: AA6061T6/ 3.0-R

@@ -1,0 +1,15 @@
+key: pc-sheet-4.5t-400x600
+name: PC Sheet - 4.5T 400 x 600 mm
+description: 原耗材編號 MAT-PC-5T-4006004D-SY；供應商 聖揚壓克力行
+category: plates
+variantOf: pc-sheet
+parameters:
+  - template: thickness
+    value: 4.5
+    unit: mm
+  - template: sheet-width
+    value: 400
+    unit: mm
+  - template: sheet-length
+    value: 600
+    unit: mm

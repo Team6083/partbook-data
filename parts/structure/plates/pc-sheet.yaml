@@ -1,0 +1,11 @@
+key: pc-sheet
+name: PC Sheet
+category: plates
+isTemplate: true
+variantParameters:
+  - thickness
+  - sheet-width
+  - sheet-length
+parameters:
+  - template: material
+    value: PC

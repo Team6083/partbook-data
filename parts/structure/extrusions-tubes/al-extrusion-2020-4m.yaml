@@ -1,0 +1,9 @@
+key: al-extrusion-2020-4m
+name: Aluminum Extrusion 20 x 20 mm x 4 m
+description: 原耗材編號 EXT-AL-2020-4M-UNK
+category: extrusions-tubes
+variantOf: al-extrusion-2020
+parameters:
+  - template: stock-length
+    value: 4
+    unit: m

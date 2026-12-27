@@ -1,0 +1,11 @@
+key: jp-jinpei
+adopt:
+  id: "6b314da25a5ee5932d913930"
+  version: 1
+name: 錦沛商行
+website: https://myship.7-11.com.tw/general/detail/GM2007281694833
+description: 嘉義可自取
+isSupplier: true
+aliases:
+  - JP流行電子3D列印
+defaultCurrency: TWD

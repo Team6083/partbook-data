@@ -1,0 +1,21 @@
+key: al-6061-sheet-8t-300x300
+name: 6061 Aluminum Sheet - 8T 300 x 300 mm
+description: 法寶供應的為 6061-T651；原耗材編號 MAT-AL6061-8T-300300-YX；另一供應商 億祥銅鋁有限公司
+category: plates
+variantOf: al-6061-sheet
+parameters:
+  - template: material
+    value: AL-6061
+  - template: thickness
+    value: 8
+    unit: mm
+  - template: sheet-width
+    value: 300
+    unit: mm
+  - template: sheet-length
+    value: 300
+    unit: mm
+supplierParts:
+  - key: al-6061-sheet-8t-300x300-fa-pao
+    company: fa-pao
+    sku: AA6061T651/ 8.0-R

@@ -2,3 +2,18 @@ key: extrusions-tubes
 name: "Extrusions & Tubes"
 description: "型材 & 管材"
 parent: structure
+parameters:
+  - template: material
+    required: true
+  - template: profile-width
+    required: false
+  - template: profile-height
+    required: false
+  - template: wall-thickness
+    required: false
+  - template: outer-diameter
+    required: false
+  - template: inner-diameter
+    required: false
+  - template: stock-length
+    required: false

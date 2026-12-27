@@ -1,0 +1,16 @@
+key: pvc-pipe-48x41
+name: PVC Pipe 48 mm OD x 41 mm ID
+description: PVC 管
+category: extrusions-tubes
+isTemplate: true
+variantParameters:
+  - stock-length
+parameters:
+  - template: material
+    value: PVC
+  - template: outer-diameter
+    value: 48
+    unit: mm
+  - template: inner-diameter
+    value: 41
+    unit: mm

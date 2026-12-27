@@ -1,0 +1,13 @@
+key: jp-pla-plus-1.75
+name: JP PLA+ Filament 1.75 mm
+category: 3d-printing-filament
+isTemplate: true
+variantParameters:
+  - color
+  - net-weight
+parameters:
+  - template: material
+    value: PLA+
+  - template: filament-diameter
+    value: 1.75
+    unit: mm

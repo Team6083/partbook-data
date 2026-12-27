@@ -1,0 +1,15 @@
+key: pc-sheet-5t-550x550
+name: PC Sheet - 5T 550 x 550 mm
+description: 原耗材編號 MAT-PC-5T-550550-UNK
+category: plates
+variantOf: pc-sheet
+parameters:
+  - template: thickness
+    value: 5
+    unit: mm
+  - template: sheet-width
+    value: 550
+    unit: mm
+  - template: sheet-length
+    value: 550
+    unit: mm

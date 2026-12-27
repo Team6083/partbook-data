@@ -1,0 +1,4 @@
+key: filament-diameter
+name: Filament Diameter
+type: number
+unit: mm

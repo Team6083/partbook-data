@@ -1,0 +1,9 @@
+key: al-5052-sheet
+name: 5052 Aluminum Sheet
+category: plates
+isTemplate: true
+variantParameters:
+  - material
+  - thickness
+  - sheet-width
+  - sheet-length

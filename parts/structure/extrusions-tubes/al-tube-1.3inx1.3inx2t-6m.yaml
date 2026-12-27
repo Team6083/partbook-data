@@ -1,0 +1,9 @@
+key: al-tube-1.3inx1.3inx2t-6m
+name: "Aluminum Tube 1.3\" x 1.3\" x 2T x 6 m"
+description: 原耗材編號 TUBE-AL-1D3Ix1D3Ix2T-6M-UNK
+category: extrusions-tubes
+variantOf: al-tube-1.3inx1.3inx2t
+parameters:
+  - template: stock-length
+    value: 6
+    unit: m

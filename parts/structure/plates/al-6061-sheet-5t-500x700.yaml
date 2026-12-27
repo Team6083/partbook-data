@@ -1,0 +1,17 @@
+key: al-6061-sheet-5t-500x700
+name: 6061 Aluminum Sheet - 5T 500 x 700 mm
+description: 原耗材編號 MAT-AL6061-5T-700500-UNK
+category: plates
+variantOf: al-6061-sheet
+parameters:
+  - template: material
+    value: AL-6061
+  - template: thickness
+    value: 5
+    unit: mm
+  - template: sheet-width
+    value: 500
+    unit: mm
+  - template: sheet-length
+    value: 700
+    unit: mm

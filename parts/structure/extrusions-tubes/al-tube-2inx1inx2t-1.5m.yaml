@@ -1,0 +1,13 @@
+key: al-tube-2inx1inx2t-1.5m
+name: "6063-T5 Aluminum Tube 2\" x 1\" x 2T x 1.5 m"
+description: 原耗材編號 TUBE-AL-2Ix1Ix2T-1D5M-FP
+category: extrusions-tubes
+variantOf: al-tube-2inx1inx2t
+parameters:
+  - template: stock-length
+    value: 1.5
+    unit: m
+supplierParts:
+  - key: al-tube-2inx1inx2t-1.5m-fa-pao
+    company: fa-pao
+    sku: "EST6063T5/ 50.8*1\""

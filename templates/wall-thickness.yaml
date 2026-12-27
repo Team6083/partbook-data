@@ -1,0 +1,4 @@
+key: wall-thickness
+name: Wall Thickness
+type: number
+unit: mm

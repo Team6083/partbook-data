@@ -1,0 +1,13 @@
+key: churro-0.5in-36in
+name: "1/2\" Hex Churro x 36\""
+category: shafts
+variantOf: churro-0.5in
+parameters:
+  - template: stock-length
+    value: 36
+    unit: in
+supplierParts:
+  - key: churro-0.5in-36in-andymark
+    company: andymark
+    sku: am-3101-3
+    url: https://www.andymark.com/products/1-2-in-churro-different-lengths
