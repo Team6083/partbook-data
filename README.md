@@ -75,6 +75,11 @@ Leave inch values in inches: the parameter's `unit` converts them. In YAML,
 quote a `name` that contains `"` or `#` (an unquoted ` #` starts a comment and
 cuts the name off): `name: "SHCS #10-32 x 1/2\" (Steel, Black Oxide)"`.
 
+**Cross-sections.** For extrusions and rectangular tubes, `profile-width` is the
+longer side of the cross-section and `profile-height` the shorter one: a
+2" x 1" tube has width `2` and height `1`. The length of the piece is
+`stock-length`. Round tubes have `outer-diameter` and `inner-diameter` instead.
+
 ## The preview comment
 
 The comment on a pull request shows what merging it would change on the server
