@@ -1,0 +1,16 @@
+key: al-extrusion-3030
+name: Aluminum Extrusion 30 x 30 mm
+description: 鋁擠型
+category: extrusions-tubes
+isTemplate: true
+variantParameters:
+  - stock-length
+parameters:
+  - template: material
+    value: Aluminum
+  - template: profile-width
+    value: 30
+    unit: mm
+  - template: profile-height
+    value: 30
+    unit: mm

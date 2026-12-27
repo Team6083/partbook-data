@@ -1,0 +1,11 @@
+key: jp-tpu-1.75-black-0.5kg
+name: JP TPU Filament 1.75 mm - Black, 0.5 kg
+description: 原耗材編號 SPL-TPU-1D75Black-D5KG-JP；供應商 JP 錦沛商行
+category: 3d-printing-filament
+variantOf: jp-tpu-1.75
+parameters:
+  - template: color
+    value: Black
+  - template: net-weight
+    value: 0.5
+    unit: kg

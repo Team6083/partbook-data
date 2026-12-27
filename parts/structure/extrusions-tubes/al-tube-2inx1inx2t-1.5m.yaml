@@ -1,0 +1,9 @@
+key: al-tube-2inx1inx2t-1.5m
+name: "Aluminum Tube 2\" x 1\" x 2T x 1.5 m"
+description: 原耗材編號 TUBE-AL-2Ix1Ix2T-1D5M-FP；供應商 法寶實業有限公司
+category: extrusions-tubes
+variantOf: al-tube-2inx1inx2t
+parameters:
+  - template: stock-length
+    value: 1.5
+    unit: m

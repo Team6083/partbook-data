@@ -1,0 +1,15 @@
+key: al-6061-sheet-3t-600x900
+name: 6061-T6 Aluminum Sheet - 3T 600 x 900 mm
+description: 原耗材編號 MAT-AL6061-3T-600900-YX；供應商 億祥銅鋁有限公司
+category: plates
+variantOf: al-6061-sheet
+parameters:
+  - template: thickness
+    value: 3
+    unit: mm
+  - template: sheet-width
+    value: 600
+    unit: mm
+  - template: sheet-length
+    value: 900
+    unit: mm

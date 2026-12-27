@@ -1,0 +1,11 @@
+key: al-5052-sheet
+name: 5052-H32 Aluminum Sheet
+category: plates
+isTemplate: true
+variantParameters:
+  - thickness
+  - sheet-width
+  - sheet-length
+parameters:
+  - template: material
+    value: AL-5052-H32

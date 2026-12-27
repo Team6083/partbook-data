@@ -1,0 +1,19 @@
+key: al-tube-1.3inx1.3inx2t
+name: "Aluminum Tube 1.3\" x 1.3\" x 2T"
+description: 鋁管材
+category: extrusions-tubes
+isTemplate: true
+variantParameters:
+  - stock-length
+parameters:
+  - template: material
+    value: Aluminum
+  - template: profile-width
+    value: 1.3
+    unit: in
+  - template: profile-height
+    value: 1.3
+    unit: in
+  - template: wall-thickness
+    value: 2
+    unit: mm

@@ -1,0 +1,9 @@
+key: al-extrusion-3030-4m
+name: Aluminum Extrusion 30 x 30 mm x 4 m
+description: 原耗材編號 EXT-AL-3030-4M-UNK
+category: extrusions-tubes
+variantOf: al-extrusion-3030
+parameters:
+  - template: stock-length
+    value: 4
+    unit: m

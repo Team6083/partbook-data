@@ -1,0 +1,11 @@
+key: jp-pla-plus-1.75-grey-1kg
+name: JP PLA+ Filament 1.75 mm - Grey, 1 kg
+description: 原耗材編號 SPL-PLAP-1D75Grey-1KG-JP；供應商 JP 錦沛商行
+category: 3d-printing-filament
+variantOf: jp-pla-plus-1.75
+parameters:
+  - template: color
+    value: Grey
+  - template: net-weight
+    value: 1
+    unit: kg

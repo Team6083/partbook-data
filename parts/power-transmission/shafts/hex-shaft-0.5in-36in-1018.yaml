@@ -1,0 +1,15 @@
+key: hex-shaft-0.5in-36in-1018
+name: "1/2\" Hex Shaft x 36\" (1018 Steel)"
+description: 原耗材編號 HEX-CS1018-D5I-36I-AM；供應商 AndyMark
+category: shafts
+variantOf: hex-shaft-0.5in
+parameters:
+  - template: material
+    value: 1018 Steel
+  - template: stock-length
+    value: 36
+    unit: in
+supplierParts:
+  - key: hex-shaft-0.5in-36in-1018-andymark
+    company: andymark
+    url: https://www.andymark.com/products/1-2-in-steel-hex-shaft-stock

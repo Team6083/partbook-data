@@ -1,0 +1,13 @@
+key: churro-0.5in
+name: "1/2\" Hex Churro"
+description: 梅花軸
+category: shafts
+isTemplate: true
+variantParameters:
+  - stock-length
+parameters:
+  - template: material
+    value: AL-6005A-T61
+  - template: hex-size
+    value: 0.5
+    unit: in

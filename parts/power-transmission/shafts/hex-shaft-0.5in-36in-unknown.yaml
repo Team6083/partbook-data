@@ -1,0 +1,9 @@
+key: hex-shaft-0.5in-36in-unknown
+name: "1/2\" Hex Shaft x 36\" (Unknown Material)"
+description: 材質與來源不明；原耗材編號 HEX-UNK-D5I-36I-UNK
+category: shafts
+variantOf: hex-shaft-0.5in
+parameters:
+  - template: stock-length
+    value: 36
+    unit: in

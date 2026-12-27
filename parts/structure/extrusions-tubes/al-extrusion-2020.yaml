@@ -1,0 +1,16 @@
+key: al-extrusion-2020
+name: Aluminum Extrusion 20 x 20 mm
+description: 鋁擠型
+category: extrusions-tubes
+isTemplate: true
+variantParameters:
+  - stock-length
+parameters:
+  - template: material
+    value: Aluminum
+  - template: profile-width
+    value: 20
+    unit: mm
+  - template: profile-height
+    value: 20
+    unit: mm

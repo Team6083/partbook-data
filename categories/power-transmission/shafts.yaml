@@ -2,3 +2,10 @@ key: shafts
 name: Shafts
 description: 軸
 parent: power-transmission
+parameters:
+  - template: material
+    required: false
+  - template: hex-size
+    required: false
+  - template: stock-length
+    required: false

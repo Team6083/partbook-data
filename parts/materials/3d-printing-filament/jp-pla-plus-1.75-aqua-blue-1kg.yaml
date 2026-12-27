@@ -1,0 +1,11 @@
+key: jp-pla-plus-1.75-aqua-blue-1kg
+name: JP PLA+ Filament 1.75 mm - Aqua Blue, 1 kg
+description: 原耗材編號 SPL-PLAP-1D75ApuaBlue-1KG-JP；供應商 JP 錦沛商行
+category: 3d-printing-filament
+variantOf: jp-pla-plus-1.75
+parameters:
+  - template: color
+    value: Aqua Blue
+  - template: net-weight
+    value: 1
+    unit: kg

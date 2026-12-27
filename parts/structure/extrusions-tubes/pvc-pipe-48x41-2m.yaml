@@ -1,0 +1,9 @@
+key: pvc-pipe-48x41-2m
+name: PVC Pipe 48 mm OD x 41 mm ID x 2 m
+description: 原耗材編號 TUBE-PVC-4841-2M-NY；供應商 南亞
+category: extrusions-tubes
+variantOf: pvc-pipe-48x41
+parameters:
+  - template: stock-length
+    value: 2
+    unit: m

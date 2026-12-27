@@ -1,0 +1,12 @@
+key: hex-shaft-0.5in
+name: "1/2\" Hex Shaft"
+description: 六角柱
+category: shafts
+isTemplate: true
+variantParameters:
+  - material
+  - stock-length
+parameters:
+  - template: hex-size
+    value: 0.5
+    unit: in

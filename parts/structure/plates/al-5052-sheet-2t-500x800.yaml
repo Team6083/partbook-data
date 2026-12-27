@@ -1,0 +1,15 @@
+key: al-5052-sheet-2t-500x800
+name: 5052-H32 Aluminum Sheet - 2T 500 x 800 mm
+description: 原耗材編號 MAT-AL5052-2T-500800-FP；供應商 法寶實業有限公司
+category: plates
+variantOf: al-5052-sheet
+parameters:
+  - template: thickness
+    value: 2
+    unit: mm
+  - template: sheet-width
+    value: 500
+    unit: mm
+  - template: sheet-length
+    value: 800
+    unit: mm
