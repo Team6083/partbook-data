@@ -1,6 +1,6 @@
 key: pinion-32dp-15t-8mm-round
 name: 15T 32 DP Pinion Gear – 8 mm Round Bore
-description: 32 DP 15 齒 pinion，8 mm 圓孔，壓入 CIM 等 8 mm 軸馬達；用於 EVO 減速箱。
+description: 32 DP 15 齒 pinion，8 mm 圓孔，壓入 CIM 等 8 mm 軸馬達；用於 EVO 減速箱。【測試：HEAD 分支的修改】
 category: gears
 manufacturerParts:
   - key: pinion-32dp-15t-8mm-round-am-3482
