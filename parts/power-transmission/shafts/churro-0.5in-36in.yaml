@@ -9,4 +9,5 @@ parameters:
 supplierParts:
   - key: churro-0.5in-36in-andymark
     company: andymark
+    sku: am-3101-3
     url: https://www.andymark.com/products/1-2-in-churro-different-lengths
