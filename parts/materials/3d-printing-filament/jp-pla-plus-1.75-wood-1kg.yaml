@@ -1,6 +1,6 @@
 key: jp-pla-plus-1.75-wood-1kg
 name: JP PLA+ Filament 1.75 mm - Wood, 1 kg
-description: 原耗材編號 SPL-PLAP-1D75Wood-1KG-JP；供應商 JP 錦沛商行
+description: 原耗材編號 SPL-PLAP-1D75Wood-1KG-JP
 category: 3d-printing-filament
 variantOf: jp-pla-plus-1.75
 parameters:
@@ -9,3 +9,7 @@ parameters:
   - template: net-weight
     value: 1
     unit: kg
+supplierParts:
+  - key: jp-pla-plus-1.75-wood-1kg-jp-jinpei
+    company: jp-jinpei
+    url: https://myship.7-11.com.tw/general/detail/GM2007281694833

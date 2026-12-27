@@ -1,6 +1,6 @@
 key: jp-tpu-1.75-white-0.5kg
 name: JP TPU Filament 1.75 mm - White, 0.5 kg
-description: 原耗材編號 SPL-TPU-1D75White-D5KG-JP；供應商 JP 錦沛商行
+description: 原耗材編號 SPL-TPU-1D75White-D5KG-JP
 category: 3d-printing-filament
 variantOf: jp-tpu-1.75
 parameters:
@@ -9,3 +9,7 @@ parameters:
   - template: net-weight
     value: 0.5
     unit: kg
+supplierParts:
+  - key: jp-tpu-1.75-white-0.5kg-jp-jinpei
+    company: jp-jinpei
+    url: https://myship.7-11.com.tw/general/detail/GM2007281694833
