@@ -1,9 +1,13 @@
 key: al-tube-2inx1inx2t-2m
-name: "Aluminum Tube 2\" x 1\" x 2T x 2 m"
-description: 原耗材編號 TUBE-AL-2Ix1Ix2T-2M-YX；供應商 億祥銅鋁有限公司
+name: "6063-T5 Aluminum Tube 2\" x 1\" x 2T x 2 m"
+description: 原耗材編號 TUBE-AL-2Ix1Ix2T-2M-YX
 category: extrusions-tubes
 variantOf: al-tube-2inx1inx2t
 parameters:
   - template: stock-length
     value: 2
     unit: m
+supplierParts:
+  - key: al-tube-2inx1inx2t-2m-fa-pao
+    company: fa-pao
+    sku: "EST6063T5/ 50.8*1\"*2"

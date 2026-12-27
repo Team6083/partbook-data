@@ -1,5 +1,5 @@
 key: al-tube-2inx1inx2t
-name: "Aluminum Tube 2\" x 1\" x 2T"
+name: "6063-T5 Aluminum Tube 2\" x 1\" x 2T"
 description: 鋁管材
 category: extrusions-tubes
 isTemplate: true
@@ -7,7 +7,7 @@ variantParameters:
   - stock-length
 parameters:
   - template: material
-    value: Aluminum
+    value: AL-6063-T5
   - template: profile-width
     value: 2
     unit: in
