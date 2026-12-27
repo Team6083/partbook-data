@@ -4,6 +4,8 @@ description: 原耗材編號 MAT-AL5052-2T-500800-FP
 category: plates
 variantOf: al-5052-sheet
 parameters:
+  - template: material
+    value: AL-5052-H32
   - template: thickness
     value: 2
     unit: mm

@@ -4,6 +4,8 @@ description: 原耗材編號 MAT-AL6061-3T-500800-FP
 category: plates
 variantOf: al-6061-sheet
 parameters:
+  - template: material
+    value: AL-6061-T6
   - template: thickness
     value: 3
     unit: mm

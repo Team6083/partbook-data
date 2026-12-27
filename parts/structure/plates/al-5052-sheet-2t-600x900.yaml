@@ -1,9 +1,11 @@
 key: al-5052-sheet-2t-600x900
-name: 5052-H32 Aluminum Sheet - 2T 600 x 900 mm
+name: 5052 Aluminum Sheet - 2T 600 x 900 mm
 description: 原耗材編號 MAT-AL5052-2T-600900-YX；供應商 億祥銅鋁有限公司
 category: plates
 variantOf: al-5052-sheet
 parameters:
+  - template: material
+    value: AL-5052
   - template: thickness
     value: 2
     unit: mm
