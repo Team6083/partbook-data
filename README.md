@@ -54,12 +54,13 @@ For screws, the template holds head and thread; the variant holds length,
 material and finish:
 
 ```
-m3-shcs                     M3 SHCS
-m3-shcs-30-steel-bo         M3 SHCS - 30mm (Steel, Black Oxide)
-10-32-shcs                  #10-32 SHCS
-10-32-shcs-0.5in-steel-bo   #10-32 SHCS - 1/2" (Steel, Black Oxide)
+m3-shcs                     SHCS M3
+m3-shcs-30-steel-bo         SHCS M3 x 30 mm (Steel, Black Oxide)
+10-32-shcs                  SHCS #10-32
+10-32-shcs-0.5in-steel-bo   SHCS #10-32 x 1/2" (Steel, Black Oxide)
 ```
 
+A screw's name is `<head> <thread> x <length> (<material>, <finish>)`.
 A stainless part has no `finish`.
 
 **Inch values.** Write each inch size in one form per field:
@@ -71,8 +72,8 @@ A stainless part has no `finish`.
 | `key` | decimal, with `in` | `0.5in`, `0.375in`, `1.25in` |
 
 Leave inch values in inches: the parameter's `unit` converts them. In YAML,
-quote a `name` that contains `"` or starts with `#`:
-`name: "#10-32 SHCS - 1/2\" (Steel, Black Oxide)"`.
+quote a `name` that contains `"` or `#` (an unquoted ` #` starts a comment and
+cuts the name off): `name: "SHCS #10-32 x 1/2\" (Steel, Black Oxide)"`.
 
 ## The preview comment
 
