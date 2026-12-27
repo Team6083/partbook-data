@@ -57,7 +57,7 @@ material and finish:
 m3-shcs                     SHCS M3
 m3-shcs-30-steel-bo         SHCS M3 x 30 mm (Steel, Black Oxide)
 10-32-shcs                  SHCS #10-32
-10-32-shcs-0.5in-steel-bo   SHCS #10-32 x 0.5" (Steel, Black Oxide)
+10-32-shcs-0.5in-steel-bo   SHCS #10-32 x 1/2" (Steel, Black Oxide)
 ```
 
 A screw's name is `<head> <thread> x <length> (<material>, <finish>)`.
@@ -68,13 +68,12 @@ A stainless part has no `finish`.
 | Field | Form | Example |
 | ----- | ---- | ------- |
 | parameter `value` | decimal, with `unit: in` | `0.5`, `0.375`, `1.25` |
-| `name` of a screw | decimal, with `"` | `0.5"`, `0.375"`, `1.25"` |
-| `name` of any other part | fraction, with `"` | `1/2"`, `3/8"`, `1-1/4"` |
+| `name` | fraction, with `"` | `1/2"`, `3/8"`, `1-1/4"` |
 | `key` | decimal, with `in` | `0.5in`, `0.375in`, `1.25in` |
 
 Leave inch values in inches: the parameter's `unit` converts them. In YAML,
 quote a `name` that contains `"` or `#` (an unquoted ` #` starts a comment and
-cuts the name off): `name: "SHCS #10-32 x 0.5\" (Steel, Black Oxide)"`.
+cuts the name off): `name: "SHCS #10-32 x 1/2\" (Steel, Black Oxide)"`.
 
 ## The preview comment
 
