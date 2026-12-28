@@ -4,6 +4,10 @@ description: CIM Motor 裸馬達，未裝 pinion。
 category: motors
 variantOf: cim-motor-2.5-in
 trackingMode: serialized
+parameters:
+  - template: net-weight
+    value: 2.8
+    unit: lb
 manufacturerParts:
   - key: cim-motor-2.5-in-no-pinion-pm25r-45f-1003
     company: ccl-motor

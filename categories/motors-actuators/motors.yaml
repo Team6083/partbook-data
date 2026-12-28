@@ -2,3 +2,28 @@ key: motors
 name: Motors
 description: 馬達
 parent: motors-actuators
+parameters:
+  - template: motor-type
+    required: true
+  - template: nominal-voltage
+    required: true
+  - template: free-speed
+    required: true
+  - template: stall-torque
+    required: true
+  - template: stall-current
+    required: true
+  - template: shaft-type
+    required: true
+  - template: free-current
+    required: false
+  - template: peak-power
+    required: false
+  - template: shaft-length
+    required: false
+  - template: body-length
+    required: false
+  - template: outer-diameter
+    required: false
+  - template: net-weight
+    required: false

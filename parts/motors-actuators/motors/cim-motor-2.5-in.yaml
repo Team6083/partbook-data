@@ -7,3 +7,34 @@ description: This brushed DC motor is 2.5 inches in diameter and delivers 337 wa
 category: motors
 trackingMode: serialized
 isTemplate: true
+variantParameters:
+  - net-weight
+parameters:
+  - template: motor-type
+    value: Brushed
+  - template: nominal-voltage
+    value: 12
+    unit: V
+  - template: free-speed
+    value: 5310
+    unit: rpm
+  - template: stall-torque
+    value: 2.425
+    unit: N·m
+  - template: stall-current
+    value: 133
+    unit: A
+  - template: shaft-type
+    value: 8 mm Round (2 mm Key)
+  - template: free-current
+    value: 2.7
+    unit: A
+  - template: peak-power
+    value: 337
+    unit: W
+  - template: shaft-length
+    value: 1.245
+    unit: in
+  - template: outer-diameter
+    value: 2.5
+    unit: in

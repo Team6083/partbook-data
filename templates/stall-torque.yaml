@@ -1,0 +1,4 @@
+key: stall-torque
+name: Stall Torque
+type: number
+unit: N·m

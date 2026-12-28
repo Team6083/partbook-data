@@ -1,0 +1,6 @@
+key: motor-type
+name: Motor Type
+type: choice
+choices:
+  - Brushed
+  - Brushless

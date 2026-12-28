@@ -1,0 +1,4 @@
+key: stall-current
+name: Stall Current
+type: number
+unit: A

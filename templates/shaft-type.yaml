@@ -1,0 +1,6 @@
+key: shaft-type
+name: Shaft Type
+type: choice
+choices:
+  - 8 mm Round (2 mm Key)
+  - 15T Spline

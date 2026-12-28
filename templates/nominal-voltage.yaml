@@ -1,0 +1,4 @@
+key: nominal-voltage
+name: Nominal Voltage
+type: number
+unit: V
