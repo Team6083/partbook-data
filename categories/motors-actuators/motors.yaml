@@ -15,6 +15,8 @@ parameters:
     required: true
   - template: shaft-type
     required: true
+  - template: performance-basis
+    required: false
   - template: free-current
     required: false
   - template: peak-power

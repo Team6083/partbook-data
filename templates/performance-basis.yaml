@@ -1,0 +1,6 @@
+key: performance-basis
+name: Performance Basis
+type: choice
+choices:
+  - Empirical
+  - Theoretical
